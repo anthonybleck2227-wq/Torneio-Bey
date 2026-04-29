@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Layout com Menus e Iframe</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ===== MENU TOPO ===== */
+#topo {
+    width: 100%;
+    background-color: #333;
+}
+
+#topo ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#topo li {
+    display: inline;
+}
+
+#topo a {
+    display: inline-block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+#topo a:hover {
+    background-color: #555;
+}
+
+/* ===== CONTAINER PRINCIPAL ===== */
+#conteudo-geral {
+    display: flex;
+    flex: 1;
+}
+
+/* ===== MENU LATERAL ===== */
+#menu {
+    width: 20%;
+    background-color: #111;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+#menu a {
+    display: block;
+    padding: 10px;
+    background-color: #666;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+#menu a:hover {
+    background-color: #333;
+}
+
+/* ===== CONTEÚDO ===== */
+#centro {
+    width: 80%;
+    background-color: #fff;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ===== RODAPÉ ===== */
+#rodape {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- MENU TOPO -->
+<div id="topo">
+    <ul>
+        <li><a href="home.html" target="conteudo">Home</a></li>
+        <li><a href="Times.html" target="conteudo">Times</a></li>
+        <li><a href="Membros.html" target="conteudo">Membros</a></li>
+    </ul>
+</div>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<div id="conteudo-geral">
+
+    <!-- MENU LATERAL -->
+    <div id="menu">
+        <ul>
+            <li><a href="home.html" target="conteudo">Home</a></li>
+            <li><a href="Times.html" target="conteudo">Times</a></li>
+            <li><a href="Sobre.html" target="conteudo">Sobre</a></li>
+            <li><a href="Membros.html" target="conteudo">Membros</a></li>
+        </ul>
+    </div>
+
+    <!-- CONTEÚDO -->
+    <div id="centro">
+        <iframe name="conteudo" src="home.html"></iframe>
+    </div>
+
+</div>
+
+<!-- RODAPÉ -->
+<div id="rodape">
+    <p>© 2026 - Torneio Beyblade</p>
+</div>
+
+</body>
+</html>
+
